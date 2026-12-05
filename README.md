@@ -35,15 +35,18 @@ An e-commerce automation platform built with React and Supabase.
 
 ## Toolkit
 
-<details>
-<summary>Web, infrastructure, IoT, and design</summary>
+**Development & Design**
 
-- **Web development** with JavaScript, TypeScript, React, Node.js, and Supabase
-- **Infrastructure and automation** with Linux, Python, Bash, Cisco, and MikroTik
-- **IoT prototyping** with ESP32 and Raspberry Pi
-- **Interface design** with Figma and Illustrator
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,ts,react,nodejs,supabase,linux,bash,figma,ai&theme=dark" alt="Python, JavaScript, TypeScript, React, Node.js, Supabase, Linux, Bash, Figma, Illustrator"></a>
 
-</details>
+**Network & IoT**
+
+<p>
+  <img src="https://raw.githubusercontent.com/Thinnur/Thinnur/main/icons/cisco.svg" alt="Cisco">&nbsp;
+  <img src="https://raw.githubusercontent.com/Thinnur/Thinnur/main/icons/mikrotik.svg" alt="MikroTik">&nbsp;
+  <img src="https://raw.githubusercontent.com/Thinnur/Thinnur/main/icons/espressif.svg" alt="ESP32">&nbsp;
+  <img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" alt="Raspberry Pi">
+</p>
 
 ## GitHub activity
 
