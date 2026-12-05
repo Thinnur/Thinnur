@@ -27,12 +27,6 @@ An IoT vault prototype that combines one-time codes and fingerprint verification
 
 [Explore the Smart Room repository](https://github.com/Thinnur/Smart-Room-for-Safe-Deposit-Box)
 
-### DiBeliin
-
-An e-commerce automation platform built with React and Supabase.
-
-[Visit DiBeliin](https://dibeliin.akzara.id/)
-
 ## Toolkit
 
 **Development & Design**
@@ -53,11 +47,11 @@ An e-commerce automation platform built with React and Supabase.
 [Browse my repositories](https://github.com/Thinnur?tab=repositories)
 
 <details>
-<summary>Watch the contribution snake</summary>
+<summary>Watch Commit Snake</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thinnur/Thinnur/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Thinnur/Thinnur/output/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution graph">
+  <img src="https://raw.githubusercontent.com/Thinnur/Thinnur/output/github-contribution-grid-snake.svg" alt="Snake dodges small brick walls on the contribution grid and earns a point for each public commit GitHub counted">
 </picture>
 
 </details>
